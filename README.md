@@ -15,6 +15,8 @@ Atualmente, estou desenvolvendo minhas habilidades em **Análise de dados**. Ten
 
 Sou curioso, colaborativo tenho bastante diciplina e dedicação.
 
+Atualmente faço estagio na Empresa Natura, como **Analytic Engineer**.
+
 ## 📘 Cursos em andamento
 
 - 🚀 Formação Analista de Dados - em andamento pela Alura
