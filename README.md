@@ -1,60 +1,78 @@
-# 🕹 Olá, eu sou Marco Aurelio!
-## Bem vindo ao meu perfil GitHub✌🏼✌🏼
+# 🕹️ Olá, eu sou Marco Aurelio Quispe!
+### 🚀 Analytics Engineer | Engenheiro de Dados (Jr) | Estudante de Engenharia da Computação
 
-🎓Estudante de Engenharia da Computação no UNASP.
-
-📊 Estagiário de Analytics Engineer na Natura.
-
-🌎 Boliviano morando em São Paulo, Brasil.
-
-📚 Apaixonado por tecnologia, o que adiante ter talento, mais não ter diciplina e dedicação.
-
-## 💡 Sobre mim
-
-Atualmente, estou desenvolvendo minhas habilidades em **Analytics Engineer**. Tenho experiência com linguagens como **Python**, **Java**, **C**, **JavaScript** e **SQL**. Busco sempre aprender algo novo e compartilhar conhecimento com a comunidade.
-
-Sou curioso, colaborativo tenho bastante diciplina e dedicação.
-
-Atualmente faço estagio na Empresa Natura, como **Analytic Engineer**.
-
-## 📘 Cursos em andamento
-
-- 🚀 Formação Analista de Dados - em andamento pela Alura
-- 🚀 Formação Analista de Dados - em andamento pela Dio
-- 📊 Formação Cientista de Dados - Udemy
-- 🧠 Cursos de lógica de Programação e Git/GitHub - Alura
-- 📈 Curso de Excel - em andamento
-
-## 🛠️ Tecnologias e Ferramentas
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=java&logoColor=white)
-![C](https://img.shields.io/badge/-C-00599C?style=flat&logo=c&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/-VSCode-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
-![Excel](https://img.shields.io/badge/-Excel-217346?style=flat&logo=microsoft-excel&logoColor=white)
-![Blender](https://img.shields.io/badge/-Blender-F5792A?style=flat&logo=blender&logoColor=white)
-
-
-## 🎯 GitHub Status
-
-<div>
-  <a href="https://github.com/marcoA204">
-    <img loading="lazy" height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcoA204&layout=compact&langs_count=7&theme=dracula"/>
-    <img loading="lazy" height="180em" src="https://github-readme-stats.vercel.app/api?username=marcoA204&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-  </a>
-</div>
-
-## 📫 Contato
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/marco-aurelio-quispe-58817026b/)  
-- 💻 [GitHub](https://github.com/marcoA204)  
-- ✉️ aurelioquispelayme@gmail.com  
-- 📍 São Paulo – SP
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marco-aurelio-quispe-58817026b/)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marcoA204)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aurelioquispelayme@gmail.com)
 
 ---
 
-⭐ Obrigado por visitar meu perfil! Sinta-se à vontade para explorar meus repositórios ou entrar em contato.
+## 💡 Sobre Mim
+
+- 🎓 **Educação**: Estudante do 8º semestre de **Engenharia da Computação no UNASP**.
+- 💼 **Atuação Profissional**: Estagiário de **Analytics Engineering na Natura**.
+- 🌎 **Origem & Localização**: Boliviano residindo em São Paulo, Brasil.
+- 🎯 **Foco**: Especializando em **Big Data**, **Cloud** e **Engenharia de Dados**, construindo e otimizando produtos de dados que suportam decisões estratégicas.
+- 🗣️ **Idiomas**: Espanhol (Nativo), Português (Fluente) e Inglês (Intermediário - Leitura Técnica).
+
+---
+
+## 🛠️ O que desenvolvo no dia a dia
+
+- **Pipelines & Big Data**: Construção e orquestração de notebooks no **Databricks** utilizando **PySpark** e **SQL**.
+- **Otimização & Tuning**: Refatoração de workflows para redução de tempo de processamento em pipelines massivas.
+- **Data Quality & CI/CD**: Monitoramento de qualidade de dados e deploy contínuo via **GitHub**.
+- **Ferramentas Internas**: Automações e aplicativos de gestão com **Google AppSheet** e **Apps Script**.
+- **Data Viz & BI**: Criação de painéis operacionais e estratégicos com **Tableau**, **Power BI** e **SAP Analytics Cloud**.
+
+---
+
+## ⚙️ Tecnologias e Ferramentas
+
+### 📊 Big Data, Cloud & Bancos de Dados
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=Databricks&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+### 📈 Business Intelligence & Data Viz
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C94C?style=for-the-badge&logo=powerbi&logoColor=black)
+![SAP SAC](https://img.shields.io/badge/SAP_Analytics_Cloud-008FD3?style=for-the-badge&logo=sap&logoColor=white)
+
+### 🛠️ DevOps, Versionamento & Automações
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![AppSheet](https://img.shields.io/badge/Google_AppSheet-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Apps Script](https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+
+---
+
+## 📜 Certificações em Destaque
+
+- 🏅 **Databricks Fundamentals Accreditation** — *Databricks Academy*
+- 🏅 **Get Started with Databricks for Data Engineering** — *Databricks Academy*
+- 🏅 **Gemini no Google Workspace** — *Google Cloud / Gentrop*
+- 🏅 **Mindset Data Driven & Análise de Dados** — *FIAP / Alura*
+- 🏅 **Formação Cientista de Dados** — *Udemy*
+
+---
+
+## 📈 Estatísticas do GitHub
+
+<div align="center">
+  <img height="180" src="https://streak-stats.demolab.com?user=marcoA204&theme=dracula" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcoA204&layout=compact&theme=dracula" />
+</div>
+
+---
+
+## 📫 Contato
+
+- 💼 **LinkedIn**: [Marco Aurelio Quispe](https://www.linkedin.com/in/marco-aurelio-quispe-58817026b/)
+- ✉️ **E-mail**: [aurelioquispelayme@gmail.com](mailto:aurelioquispelayme@gmail.com)
+- 📍 **Localização**: São Paulo – SP, Brasil
+
+---
+⭐ *Obrigado por visitar meu perfil! Sinta-se à vontade para explorar meus repositórios ou entrar em contato.*
