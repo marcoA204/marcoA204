@@ -1,5 +1,5 @@
 # 🕹️ Olá, eu sou Marco Aurelio Quispe!
-### 🚀 Analytics Engineer | Engenheiro de Dados (Jr) | Estudante de Engenharia da Computação
+### 🚀 Analytics Engineer Interno | Engenheiro de Dados | Estudante de Engenharia da Computação
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marco-aurelio-quispe-58817026b/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marcoA204)
