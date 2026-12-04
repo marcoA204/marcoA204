@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Marco Aurelio Quispe Layme - Analytics Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1026"/>
+      <stop offset="1" stop-color="#14215a"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e5243b"/>
+      <stop offset="1" stop-color="#ff5a5f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <g stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.4">
+    <line x1="1200" y1="0" x2="1200.0" y2="330.0"/>
+    <line x1="1200" y1="0" x2="1131.4" y2="322.8"/>
+    <line x1="1200" y1="0" x2="1065.8" y2="301.5"/>
+    <line x1="1200" y1="0" x2="1006.0" y2="267.0"/>
+    <line x1="1200" y1="0" x2="954.8" y2="220.8"/>
+    <line x1="1200" y1="0" x2="914.2" y2="165.0"/>
+    <line x1="1200" y1="0" x2="886.2" y2="102.0"/>
+    <line x1="1200" y1="0" x2="871.8" y2="34.5"/>
+    <path d="M1200.0,45.0 Q1195.9,39.2 1190.6,44.0 Q1187.8,37.5 1181.7,41.1 Q1180.3,34.1 1173.5,36.4 Q1173.6,29.3 1166.6,30.1 Q1168.1,23.1 1161.0,22.5 Q1164.0,16.0 1157.2,13.9 Q1161.5,8.2 1155.2,4.7" fill="none"/>
+    <path d="M1200.0,90.0 Q1191.8,78.3 1181.3,88.0 Q1175.7,74.9 1163.4,82.2 Q1160.6,68.2 1147.1,72.8 Q1147.3,58.5 1133.1,60.2 Q1136.3,46.3 1122.1,45.0 Q1128.0,32.0 1114.4,27.8 Q1123.0,16.4 1110.5,9.4" fill="none"/>
+    <path d="M1200.0,135.0 Q1187.7,117.5 1171.9,132.0 Q1163.5,112.4 1145.1,123.3 Q1140.9,102.3 1120.6,109.2 Q1120.9,87.8 1099.7,90.3 Q1104.4,69.4 1083.1,67.5 Q1092.1,48.1 1071.6,41.7 Q1084.4,24.6 1065.7,14.1" fill="none"/>
+    <path d="M1200.0,180.0 Q1183.5,156.7 1162.6,176.1 Q1151.3,149.8 1126.8,164.4 Q1121.2,136.4 1094.2,145.6 Q1094.6,117.1 1066.2,120.4 Q1072.6,92.6 1044.1,90.0 Q1056.1,64.1 1028.8,55.6 Q1045.9,32.8 1021.0,18.8" fill="none"/>
+    <path d="M1200.0,225.0 Q1179.4,195.8 1153.2,220.1 Q1139.1,187.3 1108.5,205.5 Q1101.5,170.5 1067.7,182.0 Q1068.2,146.3 1032.8,150.6 Q1040.7,115.7 1005.1,112.5 Q1020.1,80.1 986.0,69.5 Q1007.4,40.9 976.2,23.5" fill="none"/>
+    <path d="M1200.0,270.0 Q1175.3,235.0 1143.9,264.1 Q1127.0,224.7 1090.2,246.7 Q1081.9,204.6 1041.3,218.4 Q1041.9,175.6 999.4,180.7 Q1008.8,138.9 966.2,135.0 Q984.1,96.1 943.2,83.4 Q968.9,49.1 931.5,28.2" fill="none"/>
+    <path d="M1200.0,315.0 Q1171.2,274.2 1134.5,308.1 Q1114.8,262.2 1071.9,287.8 Q1062.2,238.7 1014.8,254.8 Q1015.5,204.9 965.9,210.8 Q977.0,162.0 927.2,157.5 Q948.2,112.1 900.4,97.3 Q930.3,57.3 886.7,32.9" fill="none"/>
+  </g>
+  <line x1="1010" y1="0" x2="1010" y2="168" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1.2"/>
+  <g transform="translate(1010,182)" fill="#e5243b">
+    <ellipse cx="0" cy="0" rx="9" ry="12"/>
+    <circle cx="0" cy="-15" r="6"/>
+    <g stroke="#e5243b" stroke-width="2.2" fill="none" stroke-linecap="round">
+      <path d="M-7,-6 L-18,-16 L-24,-6"/><path d="M7,-6 L18,-16 L24,-6"/>
+      <path d="M-8,0 L-21,-2 L-27,8"/><path d="M8,0 L21,-2 L27,8"/>
+      <path d="M-8,5 L-20,10 L-24,22"/><path d="M8,5 L20,10 L24,22"/>
+      <path d="M-6,9 L-15,20 L-16,32"/><path d="M6,9 L15,20 L16,32"/>
+    </g>
+  </g>
+  <rect x="56" y="62" width="6" height="104" rx="3" fill="url(#red)"/>
+  <text x="80" y="104" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#ffffff">Marco Aurelio Quispe Layme</text>
+  <text x="80" y="146" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#c9d3ff">Analytics Engineer na Natura · Engenharia de Dados</text>
+  <g font-family="Consolas, Menlo, monospace" font-size="15" font-weight="700">
+    <g transform="translate(80,206)">
+      <rect width="112" height="40" rx="20" fill="#cd7f32" fill-opacity="0.18" stroke="#cd7f32"/>
+      <text x="56" y="25" text-anchor="middle" fill="#f0b27a">bronze</text>
+    </g>
+    <path d="M196,226 C216,212 236,240 256,226" stroke="#ffffff" stroke-opacity="0.55" fill="none" stroke-width="1.6"/>
+    <g transform="translate(260,206)">
+      <rect width="112" height="40" rx="20" fill="#c0c0c0" fill-opacity="0.15" stroke="#c0c0c0"/>
+      <text x="56" y="25" text-anchor="middle" fill="#e5e7eb">silver</text>
+    </g>
+    <path d="M376,226 C396,212 416,240 436,226" stroke="#ffffff" stroke-opacity="0.55" fill="none" stroke-width="1.6"/>
+    <g transform="translate(440,206)">
+      <rect width="112" height="40" rx="20" fill="#f5c518" fill-opacity="0.15" stroke="#f5c518"/>
+      <text x="56" y="25" text-anchor="middle" fill="#ffd95a">gold</text>
+    </g>
+    <path d="M556,226 C576,212 596,240 616,226" stroke="#ffffff" stroke-opacity="0.55" fill="none" stroke-width="1.6"/>
+    <g transform="translate(620,206)">
+      <rect width="150" height="40" rx="20" fill="url(#red)"/>
+      <text x="75" y="25" text-anchor="middle" fill="#ffffff">decisão ✓</text>
+    </g>
+  </g>
+</svg>
